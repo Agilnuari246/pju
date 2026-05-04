@@ -1,0 +1,8 @@
+add device
+{"id":"PJU-001","state":1,"vin":220}
+
+tambah device lain
+{"id":"PJU-002","state":0,"vin":210}
+
+edit or update device
+{"id":"PJU-001","state":0,"vin":200}
